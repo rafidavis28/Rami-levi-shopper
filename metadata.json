@@ -1,0 +1,5 @@
+{
+  "name": "Rami Levy Smart Meal Planner",
+  "description": "A feasibility prototype for a cost-optimized meal planner using Israeli supermarket pricing data. Features kosher recipe generation, budget tracking, and auto-generated shopping lists.",
+  "requestFramePermissions": []
+}
