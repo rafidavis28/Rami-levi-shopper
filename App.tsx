@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { LayoutDashboard, ShoppingCart, Calendar, Settings, ChefHat, Tag } from 'lucide-react';
 import { MealSlot, UserPreferences, ShoppingItem, Product } from './types';
 import { generateWeeklyPlan, calculateShoppingList } from './services/engine';
@@ -79,7 +79,7 @@ function App() {
         setShoppingList(list);
         
         // Calculate Cost (Excluding pantry items)
-        const cost = list.reduce((sum, item) => {
+        const cost = list.reduce((sum: number, item: ShoppingItem) => {
             return item.inPantry ? sum : sum + item.estimatedCost;
         }, 0);
         
